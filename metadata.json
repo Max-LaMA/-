@@ -1,0 +1,6 @@
+{
+  "name": "Motion Detector",
+  "description": "Веб-приложение для обнаружения движения через камеру со звуковым оповещением и имитацией выключенного экрана.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
